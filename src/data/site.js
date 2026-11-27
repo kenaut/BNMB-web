@@ -3,7 +3,7 @@
 export const LINKS = {
   web: "https://kenaut.github.io/BNMB/",
   androidApk:
-    "https://github.com/kenaut/BNMB-android/releases/download/v0.4.0/BNMB_android-v0.4.0.apk",
+    "https://github.com/kenaut/BNMB-android/releases/download/v0.5.0/BNMB_android-v0.5.0.apk",
   androidApkMigrate:
     "https://github.com/kenaut/BNMB-android/releases/download/v0.3.1/BNMB_android-v0.3.0-migrate.apk",
   githubWeb: "https://github.com/kenaut/BNMB",
@@ -164,6 +164,125 @@ export const FEATURES = [
   },
 ];
 
+/** TTS 接入教程步骤 */
+export const TTS_STEPS = [
+  {
+    title: "准备服务与 Key",
+    desc: "注册任意一家支持的服务并创建 API Key。国内直连可选硅基流动或百炼，追求日语自然度可选 ElevenLabs。",
+  },
+  {
+    title: "打开朗读设置",
+    desc: "进入「设置 → AI 接入 → 朗读（TTS）」，网页版与 Android 版的入口和字段完全一致。",
+  },
+  {
+    title: "选服务商并填 Key",
+    desc: "选中预设后接口地址、模型与音色会自动填入；粘贴 API Key。ElevenLabs 与 MiniMax 的音色栏填 Voice ID / voice_id。",
+  },
+  {
+    title: "测试并启用",
+    desc: "点「测试并启用」会试听「書きます」。成功后回到练习：每题自动读题面，答对后再读一遍答案。",
+  },
+];
+
+/** 应用内已内置的 TTS 服务商预设（与 Android 0.5.0 设置页一致） */
+export const TTS_PROVIDERS = [
+  {
+    label: "OpenAI / 兼容接口",
+    kind: "OpenAI 兼容",
+    baseUrl: "https://api.openai.com/v1",
+    model: "tts-1",
+    voice: "alloy",
+    note: "标准 POST /audio/speech 协议，任何 OpenAI 兼容服务改地址后即可使用。",
+    docsUrl: "https://platform.openai.com/docs/guides/text-to-speech",
+  },
+  {
+    label: "硅基流动 SiliconFlow",
+    kind: "OpenAI 兼容",
+    baseUrl: "https://api.siliconflow.cn/v1",
+    model: "FunAudioLLM/CosyVoice2-0.5B",
+    voice: "claire",
+    note: "国内直连、注册赠送额度；音色可选 alex / benjamin / charles / david / anna / bella / claire / diana。",
+    docsUrl: "https://docs.siliconflow.cn/cn/userguide/capabilities/text-to-speech",
+  },
+  {
+    label: "DeepInfra（Kokoro）",
+    kind: "OpenAI 兼容",
+    baseUrl: "https://api.deepinfra.com/v1/openai",
+    model: "hexgrad/Kokoro-82M",
+    voice: "jf_alpha",
+    note: "按字符计费、延迟低；日语音色可用 jf_alpha / jf_gongitsune / jm_kumo 等。",
+    docsUrl: "https://deepinfra.com/hexgrad/Kokoro-82M/api",
+  },
+  {
+    label: "OpenRouter",
+    kind: "OpenAI 兼容",
+    baseUrl: "https://openrouter.ai/api/v1",
+    model: "openai/gpt-4o-mini-tts-2025-12-15",
+    voice: "alloy",
+    note: "一个 Key 可切换多个厂商的语音模型；也可改用 hexgrad/kokoro-82m + jf_alpha。",
+    docsUrl: "https://openrouter.ai/docs/guides/overview/multimodal/tts",
+  },
+  {
+    label: "ElevenLabs",
+    kind: "原生协议",
+    baseUrl: "https://api.elevenlabs.io",
+    model: "eleven_multilingual_v2",
+    voice: "JBFqnCBsd6RMkjVDRZzb",
+    voiceLabel: "音色（Voice ID）",
+    note: "日语自然度最好的一档，音色栏填 Voice ID（可在音色库复制）；每月有免费字符额度。",
+    docsUrl: "https://elevenlabs.io/docs/api-reference/text-to-speech/convert",
+  },
+  {
+    label: "MiniMax（海螺）",
+    kind: "原生协议",
+    baseUrl: "https://api.minimax.cn",
+    model: "speech-2.8-turbo",
+    voice: "female-shaonv",
+    voiceLabel: "音色（voice_id）",
+    note: "支持中日英等 40 种语言；音色栏填 voice_id，模型可用 speech-2.8-turbo（快）或 speech-2.8-hd（高质量）。",
+    docsUrl: "https://platform.minimaxi.com/docs/api-reference/speech-t2a-http",
+  },
+  {
+    label: "阿里百炼 通义千问 TTS",
+    kind: "原生协议",
+    baseUrl:
+      "https://dashscope.aliyuncs.com/api/v1/services/aigc/multimodal-generation/generation",
+    model: "qwen-tts",
+    voice: "Cherry",
+    note: "接口地址可填完整 URL；返回音频 URL 后会自动下载播放。音色可选 Cherry / Serena / Ethan / Chelsie。",
+    docsUrl: "https://help.aliyun.com/zh/model-studio/qwen-tts-api",
+  },
+  {
+    label: "Groq（PlayAI）",
+    kind: "OpenAI 兼容",
+    baseUrl: "https://api.groq.com/openai/v1",
+    model: "playai-tts",
+    voice: "Arista-PlayAI",
+    note: "同样是 OpenAI 兼容接口，接入方式最简单。",
+    warning: "PlayAI 音色仅支持英语与阿拉伯语，无法朗读日语假名，不建议在本项目使用。",
+  },
+];
+
+/** TTS 使用注意事项 */
+export const TTS_NOTES = [
+  {
+    title: "密钥只存本机",
+    desc: "配置保存在 localStorage 的 bnmb-tts，不写入学习进度、不随 JSON 备份导出，也不会发送到我们的服务器。",
+  },
+  {
+    title: "接口需允许跨域",
+    desc: "朗读由客户端直接请求你填写的地址，服务需返回 CORS 头；自建代理或中转时请放行 Access-Control-Allow-Origin。",
+  },
+  {
+    title: "按次计费",
+    desc: "每道题都会发起一次语音请求，费用由所选服务商结算；建议先用带免费额度的服务试用。",
+  },
+  {
+    title: "音色要支持日语",
+    desc: "务必选日语可用的模型与音色。自动朗读若被浏览器拦截，点一次题目旁的朗读按钮即可恢复。",
+  },
+];
+
 export const WORDS = [
   { kanji: "書く", kana: "かく", meaning: "写", type: "godan", level: "N5" },
   { kanji: "食べる", kana: "たべる", meaning: "吃", type: "ichidan", level: "N5" },
@@ -213,7 +332,11 @@ export const FAQS = [
   },
   {
     q: "Android 版覆盖安装会丢失进度吗？",
-    a: "v0.3.1 起不会：包名固定为 com.kenaut.bnmb 并使用同一份正式签名，后续版本只需递增 versionCode，就能直接覆盖安装并保留本地进度与做题偏好（0.3.1 / 0.3.2 → 0.4.0 均可直接覆盖）。唯一的例外是从 v0.3.0（debug 签名）升级，需要先安装迁移包导出备份，再卸载重装，详见下载页的迁移步骤。",
+    a: "v0.3.1 起不会：包名固定为 com.kenaut.bnmb 并使用同一份正式签名，后续版本只需递增 versionCode，就能直接覆盖安装并保留本地进度与做题偏好（0.3.1 / 0.3.2 / 0.4.0 → 0.5.0 均可直接覆盖）。唯一的例外是从 v0.3.0（debug 签名）升级，需要先安装迁移包导出备份，再卸载重装，详见下载页的迁移步骤。",
+  },
+  {
+    q: "语音朗读怎么开启？",
+    a: "在「设置 → AI 接入 → 朗读（TTS）」里选择服务商、填入自己的 API Key，点「测试并启用」即可。支持 OpenAI 兼容接口以及 ElevenLabs / MiniMax / 通义千问等原生协议，具体字段与预设见页面上的 TTS 接入教程。密钥只保存在本机，不会随备份导出。",
   },
   {
     q: "词库可以自己扩充吗？",

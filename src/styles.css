@@ -1712,6 +1712,206 @@ svg {
   transform: translateY(-6px);
 }
 
+/* ---------- TTS 教程 ---------- */
+
+.tts-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tts-step {
+  position: relative;
+  padding: 24px 22px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--paper-raised);
+  box-shadow: var(--shadow-sm);
+}
+
+.tts-step-num {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  margin-bottom: 14px;
+  border-radius: 50%;
+  background: var(--green);
+  color: #fff;
+  font-family: var(--mono);
+  font-size: 12px;
+}
+
+.tts-step-title {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.tts-step-desc {
+  margin: 8px 0 0;
+  font-size: 12.5px;
+  line-height: 1.7;
+  color: var(--ink-2);
+}
+
+.tts-provider-block {
+  margin-top: 44px;
+}
+
+.tts-block-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.tts-block-head h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.tts-block-head p {
+  margin: 0;
+  font-size: 12.5px;
+  color: var(--ink-3);
+}
+
+.tts-provider-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.tts-provider {
+  padding: 20px 22px 18px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--paper-raised);
+}
+
+.tts-provider-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.tts-provider-top b {
+  font-family: var(--serif);
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.tts-kind {
+  flex-shrink: 0;
+  padding: 2px 8px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 10.5px;
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+
+.tts-fields {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+}
+
+.tts-fields div {
+  display: grid;
+  grid-template-columns: 62px 1fr;
+  gap: 10px;
+  align-items: baseline;
+}
+
+.tts-fields dt {
+  font-size: 11px;
+  color: var(--ink-3);
+}
+
+.tts-fields dd {
+  margin: 0;
+  min-width: 0;
+}
+
+.tts-fields code {
+  display: block;
+  overflow-wrap: anywhere;
+  font-family: var(--mono);
+  font-size: 11px;
+  line-height: 1.6;
+  color: var(--ink-2);
+}
+
+.tts-provider-note {
+  margin: 14px 0 0;
+  font-size: 11.5px;
+  line-height: 1.7;
+  color: var(--ink-3);
+}
+
+.tts-provider-warning {
+  margin: 8px 0 0;
+  font-size: 11.5px;
+  line-height: 1.7;
+  color: #a35b3f;
+}
+
+.tts-doc-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 12px;
+  font-size: 11.5px;
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.tts-notes {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tts-notes li {
+  padding: 18px 20px;
+  border: 1px dashed var(--line);
+  border-radius: 14px;
+}
+
+.tts-notes b {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.tts-notes span {
+  display: block;
+  font-size: 11.5px;
+  line-height: 1.7;
+  color: var(--ink-3);
+}
+
 /* ---------- 下载 ---------- */
 
 .download-panel {
@@ -2177,6 +2377,19 @@ svg {
   .download-panel {
     padding: 46px;
   }
+
+  .nav {
+    gap: 18px;
+    font-size: 13px;
+  }
+
+  .tts-steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .tts-notes {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 @media (max-width: 900px) {
@@ -2388,6 +2601,17 @@ svg {
 
   .migrate-panel {
     padding: 22px 20px;
+  }
+
+  .tts-provider-grid,
+  .tts-steps,
+  .tts-notes {
+    grid-template-columns: 1fr;
+  }
+
+  .tts-block-head {
+    flex-direction: column;
+    gap: 6px;
   }
 
   .migrate-steps {

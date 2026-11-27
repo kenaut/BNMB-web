@@ -7,6 +7,7 @@ import FormExplorer from "./components/FormExplorer.vue";
 import UnlockSection from "./components/UnlockSection.vue";
 import WordLibrary from "./components/WordLibrary.vue";
 import ScreensSection from "./components/ScreensSection.vue";
+import TtsGuide from "./components/TtsGuide.vue";
 import DownloadSection from "./components/DownloadSection.vue";
 import FaqSection from "./components/FaqSection.vue";
 import SiteFooter from "./components/SiteFooter.vue";
@@ -45,6 +46,7 @@ onBeforeUnmount(() => observer?.disconnect());
     <UnlockSection />
     <WordLibrary />
     <ScreensSection />
+    <TtsGuide />
     <DownloadSection />
     <FaqSection />
   </main>

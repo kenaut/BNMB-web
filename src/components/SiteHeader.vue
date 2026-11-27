@@ -34,6 +34,7 @@ onBeforeUnmount(() => window.removeEventListener("scroll", handleScroll));
         <a href="#path">学习路径</a>
         <a href="#words">词库</a>
         <a href="#screens">界面</a>
+        <a href="#tts">TTS</a>
         <a href="#download">下载</a>
       </nav>
 

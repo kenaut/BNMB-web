@@ -15,7 +15,7 @@ import { LINKS } from "../data/site.js";
               网页版适合在电脑上安静地过一遍活用表。
             </p>
           </div>
-          <span class="download-version">ANDROID v0.4.0 · WEB</span>
+          <span class="download-version">ANDROID v0.5.0 · WEB</span>
         </div>
 
         <div class="download-cards">
@@ -24,17 +24,17 @@ import { LINKS } from "../data/site.js";
               <span class="platform-icon"><SiteIcon name="phone" :size="21" /></span>
               <div>
                 <div class="download-card-name">Android 版</div>
-                <div class="download-card-meta">APK · 12.7 MB · Android 7.0+ · v0.4.0</div>
+                <div class="download-card-meta">APK · 12.6 MB · Android 7.0+ · v0.5.0</div>
               </div>
             </div>
             <p>
               学习资源全部内置，<strong>练习与词库完全离线</strong>。
-              联网只用于「设置 → 版本更新」检查与下载新版本。
+              联网只用于「设置 → 版本更新」检查新版本，以及你自愿配置的朗读服务。
               适合通勤、地铁里每天练几局，进度保存在本机。
             </p>
             <a class="btn btn--primary" :href="LINKS.androidApk" target="_blank" rel="noopener noreferrer">
               <SiteIcon name="download" :size="17" />
-              下载 v0.4.0
+              下载 v0.5.0
             </a>
             <a
               class="download-alt-link"
@@ -44,9 +44,11 @@ import { LINKS } from "../data/site.js";
             >
               从 v0.3.0 升级？先下载迁移包（12.4 MB）
             </a>
+            <a class="download-alt-link" href="#tts">想开启语音朗读？查看 TTS 接入教程</a>
             <div class="download-tags">
               <span class="download-tag">离线练习</span>
               <span class="download-tag">应用内更新</span>
+              <span class="download-tag">语音朗读</span>
               <span class="download-tag">正式签名</span>
               <span class="download-tag">597 词</span>
             </div>
@@ -108,7 +110,7 @@ import { LINKS } from "../data/site.js";
               卸载 BNMB，系统会清除应用内的旧数据。
             </li>
             <li>
-              <strong>安装 v0.4.0</strong>
+              <strong>安装 v0.5.0</strong>
               安装上方下载的最新正式签名安装包。
             </li>
             <li>
@@ -137,9 +139,9 @@ import { LINKS } from "../data/site.js";
         </div>
 
         <p class="download-footnote">
-          v0.4.0 把学习页活用速查表改为竖屏折叠列表，动词一览支持关键词与类型／级别／形态筛选，
-          设置页新增做题偏好（振假名、形态徽章、动词属性提示）。包名仍为 com.kenaut.bnmb，
-          已安装 0.3.1 / 0.3.2 的用户可直接覆盖升级并继承进度；「设置 → 版本更新」可检查后续版本。
+          v0.5.0 同步网页端的主题、头像与语音朗读，新增原生启动图并更换应用图标；
+          「设置 → AI 接入」可接入自己的 TTS 服务（见上方教程）。包名仍为 com.kenaut.bnmb，
+          已安装 0.3.1 及之后版本的用户可直接覆盖升级并继承进度。
         </p>
       </div>
     </div>
