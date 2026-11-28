@@ -1712,6 +1712,18 @@ svg {
   transform: translateY(-6px);
 }
 
+.hero-legacy {
+  margin: 16px 0 0;
+  font-size: 12.5px;
+  color: var(--ink-3);
+}
+
+.hero-legacy a {
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* ---------- TTS 教程 ---------- */
 
 .tts-steps {

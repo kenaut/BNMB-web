@@ -28,10 +28,12 @@ npm run preview  # 预览构建产物
 
 ## 相关链接
 
-- 网页版应用：<https://kenaut.github.io/BNMB/>
+- 网页版应用：<https://bnmb-apf.pages.dev/>
+- 旧版网页版（GitHub Pages）：<https://kenaut.github.io/BNMB/>
 - Web 版源码：<https://github.com/kenaut/BNMB>
 - Android 版：<https://github.com/kenaut/BNMB-android>
-- Android 下载（v0.5.0）：<https://github.com/kenaut/BNMB-android/releases/download/v0.5.0/BNMB_android-v0.5.0.apk>
+- Android 下载（v0.5.1）：<https://github.com/kenaut/BNMB-android/releases/download/v0.5.1/BNMB_android-v0.5.1.apk>
+- Android 下载（Gitee 镜像）：<https://gitee.com/kenaut/bnmb-augm/releases/download/v0.5.1/BNMB_android-v0.5.1.apk>
 - v0.3.0 迁移包：<https://github.com/kenaut/BNMB-android/releases/download/v0.3.1/BNMB_android-v0.3.0-migrate.apk>
 
 ## License

@@ -52,6 +52,11 @@ const isHandheld = ref(detectDevice() === "mobile");
           </a>
         </div>
 
+        <p class="hero-legacy">
+          旧版网页版入口：
+          <a :href="LINKS.webLegacy" target="_blank" rel="noopener noreferrer">kenaut.github.io/BNMB</a>
+        </p>
+
         <p class="hero-trust">
           <span>597 个动词</span>
           <span>Android 离线练习</span>

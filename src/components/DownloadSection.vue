@@ -15,7 +15,7 @@ import { LINKS } from "../data/site.js";
               网页版适合在电脑上安静地过一遍活用表。
             </p>
           </div>
-          <span class="download-version">ANDROID v0.5.0 · WEB</span>
+          <span class="download-version">ANDROID v0.5.1 · WEB</span>
         </div>
 
         <div class="download-cards">
@@ -24,7 +24,7 @@ import { LINKS } from "../data/site.js";
               <span class="platform-icon"><SiteIcon name="phone" :size="21" /></span>
               <div>
                 <div class="download-card-name">Android 版</div>
-                <div class="download-card-meta">APK · 12.6 MB · Android 7.0+ · v0.5.0</div>
+                <div class="download-card-meta">APK · 12.7 MB · Android 7.0+ · v0.5.1</div>
               </div>
             </div>
             <p>
@@ -34,7 +34,15 @@ import { LINKS } from "../data/site.js";
             </p>
             <a class="btn btn--primary" :href="LINKS.androidApk" target="_blank" rel="noopener noreferrer">
               <SiteIcon name="download" :size="17" />
-              下载 v0.5.0
+              下载 v0.5.1（GitHub）
+            </a>
+            <a
+              class="download-alt-link"
+              :href="LINKS.androidApkGitee"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Gitee 镜像下载 v0.5.1（国内更快）
             </a>
             <a
               class="download-alt-link"
@@ -59,15 +67,23 @@ import { LINKS } from "../data/site.js";
               <span class="platform-icon"><SiteIcon name="globe" :size="21" /></span>
               <div>
                 <div class="download-card-name">Web 版</div>
-                <div class="download-card-meta">浏览器 · 免安装 · GitHub Pages</div>
+                <div class="download-card-meta">浏览器 · 免安装 · Cloudflare Pages</div>
               </div>
             </div>
             <p>
               打开网页即可练习，桌面与手机浏览器都能用。适合先体验，或在大屏幕上完整过一遍 12 种形态。
             </p>
             <a class="btn btn--ghost-light" :href="LINKS.web" target="_blank" rel="noopener noreferrer">
-              前往网页版
+              前往新版网页版
               <SiteIcon name="external" :size="16" />
+            </a>
+            <a
+              class="download-alt-link"
+              :href="LINKS.webLegacy"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              旧版网页版（GitHub Pages）仍可访问
             </a>
             <div class="download-tags">
               <span class="download-tag">免安装</span>
@@ -110,7 +126,7 @@ import { LINKS } from "../data/site.js";
               卸载 BNMB，系统会清除应用内的旧数据。
             </li>
             <li>
-              <strong>安装 v0.5.0</strong>
+              <strong>安装 v0.5.1</strong>
               安装上方下载的最新正式签名安装包。
             </li>
             <li>
@@ -139,8 +155,9 @@ import { LINKS } from "../data/site.js";
         </div>
 
         <p class="download-footnote">
-          v0.5.0 同步网页端的主题、头像与语音朗读，新增原生启动图并更换应用图标；
-          「设置 → AI 接入」可接入自己的 TTS 服务（见上方教程）。包名仍为 com.kenaut.bnmb，
+          v0.5.1 新增安卓本地 TTS：直接调用系统语音引擎，离线也能发音、不需要 API Key，
+          在「设置 → 朗读（TTS）」中可随时切换；云端 AI 朗读配置不受影响。
+          同时修复了深色模式状态栏与应用图标显示。包名仍为 com.kenaut.bnmb，
           已安装 0.3.1 及之后版本的用户可直接覆盖升级并继承进度。
         </p>
       </div>

@@ -13,6 +13,7 @@ import { TTS_STEPS, TTS_PROVIDERS, TTS_NOTES } from "../data/site.js";
           v0.5.0 起支持朗读：题目出现时自动读题面，答对后再读一遍答案。
           支持 OpenAI 兼容接口，以及 ElevenLabs、MiniMax、通义千问等原生协议。
           用你自己的 Key，配置只保存在本机。
+          <strong>如果只想离线听发音</strong>，Android v0.5.1 起也内置了系统本地 TTS，免 Key、免网络。
         </p>
       </div>
 
