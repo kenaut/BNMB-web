@@ -18,7 +18,7 @@ const year = new Date().getFullYear();
           </a>
           <p>
             开源日语动词活用训练工具。12 种活用形、597 个动词、双向出题，
-            无需账号，数据只留在本地。
+            免登录可练，可选云端账号同步。
           </p>
         </div>
 
@@ -38,6 +38,9 @@ const year = new Date().getFullYear();
           </div>
           <div class="footer-col">
             <h4>关于</h4>
+            <a href="#terms">用户协议</a>
+            <a href="#privacy">隐私政策</a>
+            <a href="#tts">TTS 接入教程</a>
             <span>MIT License</span>
             <span>Web 版 · React</span>
             <span>官网 · Vue 3</span>

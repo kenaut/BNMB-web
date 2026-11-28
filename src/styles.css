@@ -1214,7 +1214,7 @@ svg {
 
 .feature-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 18px;
 }
 
@@ -2278,6 +2278,89 @@ svg {
   color: var(--ink-2);
 }
 
+/* ---------- 法律文档 ---------- */
+
+.legal-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.legal-tab {
+  padding: 9px 22px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  font-family: inherit;
+  font-size: 13px;
+  color: var(--ink-2);
+  cursor: pointer;
+  transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+
+.legal-tab.is-active {
+  background: var(--green);
+  border-color: var(--green);
+  color: #fff;
+}
+
+.legal-doc {
+  max-width: 860px;
+  padding: 40px 44px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--paper-raised);
+  box-shadow: var(--shadow-sm);
+  scroll-margin-top: 96px;
+}
+
+.legal-doc-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.legal-doc-head h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 26px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.legal-updated {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--ink-3);
+}
+
+.legal-intro {
+  margin: 0;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+  line-height: 1.9;
+  color: var(--ink-2);
+}
+
+.legal-doc section h4 {
+  margin: 26px 0 10px;
+  font-family: var(--serif);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.legal-doc section p {
+  margin: 0 0 8px;
+  font-size: 13px;
+  line-height: 1.9;
+  color: var(--ink-2);
+}
+
 /* ---------- 页脚 ---------- */
 
 .site-footer {
@@ -2624,6 +2707,10 @@ svg {
   .tts-block-head {
     flex-direction: column;
     gap: 6px;
+  }
+
+  .legal-doc {
+    padding: 26px 22px;
   }
 
   .migrate-steps {

@@ -15,7 +15,7 @@ import { LINKS } from "../data/site.js";
               网页版适合在电脑上安静地过一遍活用表。
             </p>
           </div>
-          <span class="download-version">ANDROID v0.5.1 · WEB</span>
+          <span class="download-version">ANDROID v0.6.0 · WEB</span>
         </div>
 
         <div class="download-cards">
@@ -24,17 +24,17 @@ import { LINKS } from "../data/site.js";
               <span class="platform-icon"><SiteIcon name="phone" :size="21" /></span>
               <div>
                 <div class="download-card-name">Android 版</div>
-                <div class="download-card-meta">APK · 12.7 MB · Android 7.0+ · v0.5.1</div>
+                <div class="download-card-meta">APK · 12.7 MB · Android 7.0+ · v0.6.0</div>
               </div>
             </div>
             <p>
               学习资源全部内置，<strong>练习与词库完全离线</strong>。
-              联网只用于「设置 → 版本更新」检查新版本，以及你自愿配置的朗读服务。
-              适合通勤、地铁里每天练几局，进度保存在本机。
+              v0.6.0 新增云账号与云同步、底部「查词」标签页，本地账户仍可离线使用。
+              联网只用于版本更新，以及你主动开启的云同步或朗读服务。
             </p>
             <a class="btn btn--primary" :href="LINKS.androidApk" target="_blank" rel="noopener noreferrer">
               <SiteIcon name="download" :size="17" />
-              下载 v0.5.1（GitHub）
+              下载 v0.6.0（GitHub）
             </a>
             <a
               class="download-alt-link"
@@ -42,7 +42,7 @@ import { LINKS } from "../data/site.js";
               target="_blank"
               rel="noopener noreferrer"
             >
-              Gitee 镜像下载 v0.5.1（国内更快）
+              Gitee 镜像下载 v0.6.0（国内更快）
             </a>
             <a
               class="download-alt-link"
@@ -56,6 +56,7 @@ import { LINKS } from "../data/site.js";
             <div class="download-tags">
               <span class="download-tag">离线练习</span>
               <span class="download-tag">应用内更新</span>
+              <span class="download-tag">云同步</span>
               <span class="download-tag">语音朗读</span>
               <span class="download-tag">正式签名</span>
               <span class="download-tag">597 词</span>
@@ -67,11 +68,13 @@ import { LINKS } from "../data/site.js";
               <span class="platform-icon"><SiteIcon name="globe" :size="21" /></span>
               <div>
                 <div class="download-card-name">Web 版</div>
-                <div class="download-card-meta">浏览器 · 免安装 · Cloudflare Pages</div>
+                <div class="download-card-meta">浏览器 · 免安装 · 可选云同步</div>
               </div>
             </div>
             <p>
-              打开网页即可练习，桌面与手机浏览器都能用。适合先体验，或在大屏幕上完整过一遍 12 种形态。
+              新版网页版部署于 Cloudflare Pages，打开即用。本地账户免登录直接练；
+              注册云端账号后，进度、统计与偏好自动同步，多设备冲突可选择合并。
+              与 Android 版使用同一套词库与 12 形活用规则，两端进度可通过 JSON 备份互迁。
             </p>
             <a class="btn btn--ghost-light" :href="LINKS.web" target="_blank" rel="noopener noreferrer">
               前往新版网页版
@@ -88,6 +91,7 @@ import { LINKS } from "../data/site.js";
             <div class="download-tags">
               <span class="download-tag">免安装</span>
               <span class="download-tag">本地存储</span>
+              <span class="download-tag">云同步</span>
               <span class="download-tag">JSON 备份</span>
             </div>
           </article>
@@ -126,7 +130,7 @@ import { LINKS } from "../data/site.js";
               卸载 BNMB，系统会清除应用内的旧数据。
             </li>
             <li>
-              <strong>安装 v0.5.1</strong>
+              <strong>安装 v0.6.0</strong>
               安装上方下载的最新正式签名安装包。
             </li>
             <li>
@@ -155,10 +159,9 @@ import { LINKS } from "../data/site.js";
         </div>
 
         <p class="download-footnote">
-          v0.5.1 新增安卓本地 TTS：直接调用系统语音引擎，离线也能发音、不需要 API Key，
-          在「设置 → 朗读（TTS）」中可随时切换；云端 AI 朗读配置不受影响。
-          同时修复了深色模式状态栏与应用图标显示。包名仍为 com.kenaut.bnmb，
-          已安装 0.3.1 及之后版本的用户可直接覆盖升级并继承进度。
+          v0.6.0 新增云账号与云同步（含冲突处理弹窗）、底部「查词」标签页，
+          登录与注册需同意用户协议与隐私政策；同时修复深色模式下「版本更新」页的显示问题。
+          包名仍为 com.kenaut.bnmb、同一正式签名，已安装 0.3.1 及之后版本的用户可直接覆盖升级并继承进度。
         </p>
       </div>
     </div>

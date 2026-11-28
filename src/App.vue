@@ -10,6 +10,7 @@ import ScreensSection from "./components/ScreensSection.vue";
 import TtsGuide from "./components/TtsGuide.vue";
 import DownloadSection from "./components/DownloadSection.vue";
 import FaqSection from "./components/FaqSection.vue";
+import LegalSection from "./components/LegalSection.vue";
 import SiteFooter from "./components/SiteFooter.vue";
 
 let observer = null;
@@ -49,6 +50,7 @@ onBeforeUnmount(() => observer?.disconnect());
     <TtsGuide />
     <DownloadSection />
     <FaqSection />
+    <LegalSection />
   </main>
   <SiteFooter />
 </template>

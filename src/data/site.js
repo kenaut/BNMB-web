@@ -4,9 +4,9 @@ export const LINKS = {
   web: "https://bnmb-apf.pages.dev/",
   webLegacy: "https://kenaut.github.io/BNMB/",
   androidApk:
-    "https://github.com/kenaut/BNMB-android/releases/download/v0.5.1/BNMB_android-v0.5.1.apk",
+    "https://github.com/kenaut/BNMB-android/releases/download/v0.6.0/BNMB_android-v0.6.0.apk",
   androidApkGitee:
-    "https://gitee.com/kenaut/bnmb-augm/releases/download/v0.5.1/BNMB_android-v0.5.1.apk",
+    "https://gitee.com/kenaut/bnmb-augm/releases/download/v0.6.0/BNMB_android-v0.6.0.apk",
   androidApkMigrate:
     "https://github.com/kenaut/BNMB-android/releases/download/v0.3.1/BNMB_android-v0.3.0-migrate.apk",
   githubWeb: "https://github.com/kenaut/BNMB",
@@ -162,8 +162,13 @@ export const FEATURES = [
   },
   {
     icon: "shield",
-    title: "数据只在本地",
-    desc: "无需账号与后端，进度存于浏览器 localStorage，支持 JSON 导出／导入，存档异常会自动降级。",
+    title: "本地优先，可迁移",
+    desc: "免登录直接练，进度存于本机 localStorage，可导出／导入 JSON；TTS Key 只存本机，不随备份或同步上传。",
+  },
+  {
+    icon: "cloud",
+    title: "云端账号（可选）",
+    desc: "注册云端账号后，进度、统计、签到与偏好自动同步到云端；多设备按增量合并不互相覆盖，随时可切回本地账户。",
   },
 ];
 
@@ -323,11 +328,15 @@ export const UNLOCK_BATCHES = [
 export const FAQS = [
   {
     q: "需要注册账号或联网吗？",
-    a: "不需要注册。网页版打开即可练习，Android 版把全部学习资源打包进安装包，练习与词库全程离线。v0.3.2 起申请了联网权限，但只用于「设置 → 版本更新」检查与下载新版本，不联网也完全不影响使用。所有学习进度只保存在设备本地，不会上传到任何服务器。",
+    a: "不需要注册。网页版与 Android 版都能以本地账户直接练习，学习资源全部内置，练习与词库离线可用。联网只用于「版本更新」检查，以及你主动开启的云同步或 TTS 朗读。需要多设备同步时，再注册云端账号即可，本地账户随时可用。",
   },
   {
     q: "学习数据存在哪里？换设备怎么办？",
-    a: "进度保存在浏览器的 localStorage 中（键名 bnmb-progress），包含回合成绩、分形态统计与连续学习天数。网页版与 Android 版都可以在「数据管理」中导出 JSON 备份、再导入到另一台设备。存档损坏或版本不兼容时会自动降级为默认数据，不会白屏。",
+    a: "本地进度保存在 localStorage（键名 bnmb-progress），网页版与 Android 版都支持导出／导入 JSON 备份。登录云端账号后，进度、统计、签到、偏好与头像会自动同步到云端，换设备登录即可接续。TTS API Key 只保存在本机，不会上传。",
+  },
+  {
+    q: "多设备同时练习会互相覆盖吗？",
+    a: "不会。同步按「设备增量 + 服务端基线」合并，重复上传不会重复计数。本机与云端数据不一致时会暂停自动同步并展示双方概况，由你选择保留本地、保留云端或合并，确认之前不会覆盖任何一方数据。",
   },
   {
     q: "为什么要分批解锁活用形？",
@@ -335,7 +344,7 @@ export const FAQS = [
   },
   {
     q: "Android 版覆盖安装会丢失进度吗？",
-    a: "v0.3.1 起不会：包名固定为 com.kenaut.bnmb 并使用同一份正式签名，后续版本只需递增 versionCode，就能直接覆盖安装并保留本地进度与做题偏好（0.3.1 / 0.3.2 / 0.4.0 / 0.5.0 → 0.5.1 均可直接覆盖）。唯一的例外是从 v0.3.0（debug 签名）升级，需要先安装迁移包导出备份，再卸载重装，详见下载页的迁移步骤。",
+    a: "v0.3.1 起不会：包名固定为 com.kenaut.bnmb 并使用同一份正式签名，后续版本只需递增 versionCode，就能直接覆盖安装并保留本地进度与做题偏好（0.3.1 / 0.3.2 / 0.4.0 / 0.5.0 / 0.5.1 → 0.6.0 均可直接覆盖）。唯一的例外是从 v0.3.0（debug 签名）升级，需要先安装迁移包导出备份，再卸载重装，详见下载页的迁移步骤。",
   },
   {
     q: "语音朗读怎么开启？",

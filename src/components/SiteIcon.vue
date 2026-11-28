@@ -68,6 +68,10 @@ defineProps({
       <path d="M12 3l8 3v6c0 4.6-3.3 7.9-8 9-4.7-1.1-8-4.4-8-9V6z" />
       <path d="m8.5 12 2.5 2.5 4.5-4.5" />
     </template>
+    <template v-else-if="name === 'cloud'">
+      <path d="M7 18a5 5 0 1 1 .6-9.96A6 6 0 0 1 19 10a4 4 0 0 1 0 8z" />
+      <path d="m9.5 13 2 2 3.5-3.5" />
+    </template>
     <template v-else-if="name === 'lock'">
       <rect x="4" y="11" width="16" height="10" rx="2" />
       <path d="M8 11V7a4 4 0 0 1 8 0v4" />

@@ -26,7 +26,7 @@ const isHandheld = ref(detectDevice() === "mobile");
         <p class="hero-lead">
           像多邻国一样，用一回合 10 题反复练习
           <strong>12 种活用形</strong>；从「書く」到「書かせられる」，让变形不再靠临时回想。
-          无需注册，数据只留在你的设备里。
+          免登录直接练，需要多设备同步时再登录云端账号。
         </p>
 
         <div class="hero-actions">
