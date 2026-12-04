@@ -15,7 +15,7 @@ const isHandheld = ref(detectDevice() === "mobile");
     <span class="hero-watermark" aria-hidden="true">変</span>
     <div class="shell hero-grid">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-dot"></span>开源 · 本地优先 · 无账号</p>
+        <p class="eyebrow"><span class="eyebrow-dot"></span>开源 · 本地优先 · 免登录</p>
         <p class="hero-jp">
           <span class="hero-jp-main">変にまび</span>
           <span class="hero-jp-note">BNMB · HEN NI MABI</span>
@@ -61,7 +61,7 @@ const isHandheld = ref(detectDevice() === "mobile");
           <span>597 个动词</span>
           <span>Android 离线练习</span>
           <span>MIT 开源</span>
-          <span>无需账号</span>
+          <span>免登录可练</span>
         </p>
       </div>
 

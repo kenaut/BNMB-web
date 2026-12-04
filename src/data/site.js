@@ -4,9 +4,9 @@ export const LINKS = {
   web: "https://bnmb-apf.pages.dev/",
   webLegacy: "https://kenaut.github.io/BNMB/",
   androidApk:
-    "https://github.com/kenaut/BNMB-android/releases/download/v0.6.0/BNMB_android-v0.6.0.apk",
+    "https://github.com/kenaut/BNMB-android/releases/download/v0.7.0/BNMB_android-v0.7.0.apk",
   androidApkGitee:
-    "https://gitee.com/kenaut/bnmb-augm/releases/download/v0.6.0/BNMB_android-v0.6.0.apk",
+    "https://gitee.com/kenaut/bnmb-augm/releases/download/v0.7.0/BNMB_android-v0.7.0.apk",
   androidApkMigrate:
     "https://github.com/kenaut/BNMB-android/releases/download/v0.3.1/BNMB_android-v0.3.0-migrate.apk",
   githubWeb: "https://github.com/kenaut/BNMB",
@@ -158,7 +158,12 @@ export const FEATURES = [
   {
     icon: "chart",
     title: "弱项一目了然",
-    desc: "分形态正确率、弱项动词 Top 5、最近成绩与火花连胜，帮你找到真正需要复习的地方。",
+    desc: "分形态正确率、弱项动词 Top 5、最近成绩、火花连胜与累计 XP，帮你找到真正需要复习的地方。",
+  },
+  {
+    icon: "bookmark",
+    title: "错题本与逐题回顾",
+    desc: "答错的题按「动词 × 活用形 × 出题方向」自动收录，可挑题重练或一键练全部；结果页支持逐题回看，也能单条移除。",
   },
   {
     icon: "shield",
@@ -168,7 +173,17 @@ export const FEATURES = [
   {
     icon: "cloud",
     title: "云端账号（可选）",
-    desc: "注册云端账号后，进度、统计、签到与偏好自动同步到云端；多设备按增量合并不互相覆盖，随时可切回本地账户。",
+    desc: "注册云端账号后，进度、统计、签到、错题与偏好自动同步到云端；多设备按增量合并不互相覆盖，随时可切回本地账户。",
+  },
+  {
+    icon: "trophy",
+    title: "好友与排行榜",
+    desc: "搜索并关注其他学习者，互相关注即成为好友；XP 榜按累计经验排名，连胜榜按当前连续学习天数排名。",
+  },
+  {
+    icon: "user",
+    title: "个人主页",
+    desc: "昵称、头像、性别、地区、JLPT 成绩与联系方式按需展示；公开主页可查看 XP、正确率、完成局数、连胜与关注数据。",
   },
 ];
 
@@ -339,12 +354,20 @@ export const FAQS = [
     a: "不会。同步按「设备增量 + 服务端基线」合并，重复上传不会重复计数。本机与云端数据不一致时会暂停自动同步并展示双方概况，由你选择保留本地、保留云端或合并，确认之前不会覆盖任何一方数据。",
   },
   {
+    q: "XP、好友和排行榜需要登录吗？",
+    a: "需要。完成一局固定 +10 XP，每答对 1 题 +10 XP，全部答对再额外 +30 XP。好友、排行榜与公开个人主页都基于云端账号，登录后可搜索关注其他学习者、查看 XP 榜与连胜榜；本地账户不受影响，只是看不到这些社交功能。",
+  },
+  {
+    q: "错题本会记什么？能同步吗？",
+    a: "答错的题目按「动词 × 活用形 × 出题方向」去重收录，最多保留 500 条，并记录累计答错次数。错题本与删除记录都会随云同步，删除采用墓碑标记，避免在其他设备上重新出现；本地账户则只存在本机 bnmb-wrongbook。",
+  },
+  {
     q: "为什么要分批解锁活用形？",
     a: "单个形态累计答对 5 次即视为掌握。当前批次的形态全部掌握后，下一批才会自动解锁。这样能避免一开始就被受身、使役等复杂变形淹没，适合循序渐进地建立语感。",
   },
   {
     q: "Android 版覆盖安装会丢失进度吗？",
-    a: "v0.3.1 起不会：包名固定为 com.kenaut.bnmb 并使用同一份正式签名，后续版本只需递增 versionCode，就能直接覆盖安装并保留本地进度与做题偏好（0.3.1 / 0.3.2 / 0.4.0 / 0.5.0 / 0.5.1 → 0.6.0 均可直接覆盖）。唯一的例外是从 v0.3.0（debug 签名）升级，需要先安装迁移包导出备份，再卸载重装，详见下载页的迁移步骤。",
+    a: "v0.3.1 起不会：包名固定为 com.kenaut.bnmb 并使用同一份正式签名，后续版本只需递增 versionCode，就能直接覆盖安装并保留本地进度与做题偏好（0.3.1 / 0.3.2 / 0.4.0 / 0.5.0 / 0.5.1 / 0.6.0 → 0.7.0 均可直接覆盖）。唯一的例外是从 v0.3.0（debug 签名）升级，需要先安装迁移包导出备份，再卸载重装，详见下载页的迁移步骤。",
   },
   {
     q: "语音朗读怎么开启？",

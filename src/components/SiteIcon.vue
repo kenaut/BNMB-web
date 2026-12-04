@@ -72,6 +72,21 @@ defineProps({
       <path d="M7 18a5 5 0 1 1 .6-9.96A6 6 0 0 1 19 10a4 4 0 0 1 0 8z" />
       <path d="m9.5 13 2 2 3.5-3.5" />
     </template>
+    <template v-else-if="name === 'bookmark'">
+      <path d="M7 3.5h10a1 1 0 0 1 1 1V21l-6-4.2L6 21V4.5a1 1 0 0 1 1-1z" />
+    </template>
+    <template v-else-if="name === 'trophy'">
+      <path d="M8 4h8v5a4 4 0 0 1-8 0z" />
+      <path d="M8 5H5.5A1.5 1.5 0 0 0 4 6.5C4 9 5.8 11 8 11" />
+      <path d="M16 5h2.5A1.5 1.5 0 0 1 20 6.5C20 9 18.2 11 16 11" />
+      <path d="M12 13v4" />
+      <path d="M8.5 21h7" />
+      <path d="M10 17.5h4l1 3.5H9z" />
+    </template>
+    <template v-else-if="name === 'user'">
+      <circle cx="12" cy="8" r="3.5" />
+      <path d="M4.5 20a7.5 7.5 0 0 1 15 0" />
+    </template>
     <template v-else-if="name === 'lock'">
       <rect x="4" y="11" width="16" height="10" rx="2" />
       <path d="M8 11V7a4 4 0 0 1 8 0v4" />
