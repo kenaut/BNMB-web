@@ -15,7 +15,7 @@ import { LINKS } from "../data/site.js";
               网页版适合在电脑上安静地过一遍活用表。
             </p>
           </div>
-          <span class="download-version">ANDROID v0.7.0 · WEB</span>
+          <span class="download-version">ANDROID v0.7.1 · WEB</span>
         </div>
 
         <div class="download-cards">
@@ -24,17 +24,18 @@ import { LINKS } from "../data/site.js";
               <span class="platform-icon"><SiteIcon name="phone" :size="21" /></span>
               <div>
                 <div class="download-card-name">Android 版</div>
-                <div class="download-card-meta">APK · 12.7 MB · Android 7.0+ · v0.7.0</div>
+                <div class="download-card-meta">APK · 20.7 MB · Android 7.0+ · v0.7.1</div>
               </div>
             </div>
             <p>
               学习资源全部内置，<strong>练习与词库完全离线</strong>。
-              v0.7.0 新增好友、排行榜、个人主页与错题本，底部导航改为
-              首页／学习／查询／设置／更多五个标签，本地账户仍可离线使用。
+              v0.7.1 修复「开始训练」无法出题的问题，内置思源宋体可离线切换，
+              图标按矢量比例重绘更清晰；好友、排行榜、错题本与云同步保持不变，
+              本地账户仍可离线使用。
             </p>
             <a class="btn btn--primary" :href="LINKS.androidApk" target="_blank" rel="noopener noreferrer">
               <SiteIcon name="download" :size="17" />
-              下载 v0.7.0（GitHub）
+              下载 v0.7.1（GitHub）
             </a>
             <a
               class="download-alt-link"
@@ -42,7 +43,7 @@ import { LINKS } from "../data/site.js";
               target="_blank"
               rel="noopener noreferrer"
             >
-              Gitee 镜像下载 v0.7.0（国内更快）
+              Gitee 镜像下载 v0.7.1（国内更快）
             </a>
             <a
               class="download-alt-link"
@@ -59,6 +60,7 @@ import { LINKS } from "../data/site.js";
               <span class="download-tag">云同步</span>
               <span class="download-tag">好友排行</span>
               <span class="download-tag">错题本</span>
+              <span class="download-tag">内置宋体</span>
               <span class="download-tag">语音朗读</span>
               <span class="download-tag">597 词</span>
             </div>
@@ -132,7 +134,7 @@ import { LINKS } from "../data/site.js";
               卸载 BNMB，系统会清除应用内的旧数据。
             </li>
             <li>
-              <strong>安装 v0.7.0</strong>
+              <strong>安装 v0.7.1</strong>
               安装上方下载的最新正式签名安装包。
             </li>
             <li>
@@ -161,10 +163,10 @@ import { LINKS } from "../data/site.js";
         </div>
 
         <p class="download-footnote">
-          v0.7.0 与网页端同步好友、排行榜、个人主页与错题本，新增 XP 累计与练习结果逐题回顾；
-          安卓端改用首页／学习／查询／设置／更多底部导航，学习页恢复竖屏折叠列表，
-          API 走 Pages 同源代理改善国内直连，教程视频支持流式播放与拖动进度。
-          versionCode 10、包名与正式签名不变，已安装 0.3.1 及之后版本的用户可直接覆盖升级并继承进度。
+          v0.7.1 修复点击「开始训练」后无法出题的问题，内置思源宋体（Noto Serif SC）离线可用，
+          设置 → 外观新增字体切换，并修复部分图标边缘模糊；网页端同步了标签页保活、首页计时暂停、
+          查询与排行榜分页加载和排行榜头像修复。包体积因内置字体增至 20.7 MB。
+          versionCode 11、包名与正式签名不变，已安装 0.3.1 及之后版本的用户可直接覆盖升级并继承进度。
         </p>
       </div>
     </div>
