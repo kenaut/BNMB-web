@@ -28,7 +28,7 @@ npm run preview  # 预览构建产物
 
 ## 相关链接
 
-- 网页版应用：<https://bnmb-apf.pages.dev/>
+- 网页版应用：<https://bnmb.kenaut.dev/>
 - 旧版网页版（GitHub Pages）：<https://kenaut.github.io/BNMB/>
 - Web 版源码：<https://github.com/kenaut/BNMB>
 - Android 版：<https://github.com/kenaut/BNMB-android>

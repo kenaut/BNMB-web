@@ -1,7 +1,7 @@
 /** 官网文案与演示数据（示例活用均与 BNMB 站内活用引擎输出一致） */
 
 export const LINKS = {
-  web: "https://bnmb-apf.pages.dev/",
+  web: "https://bnmb.kenaut.dev/",
   webLegacy: "https://kenaut.github.io/BNMB/",
   androidApk:
     "https://github.com/kenaut/BNMB-android/releases/download/v0.7.0/BNMB_android-v0.7.0.apk",
